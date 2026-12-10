@@ -1,0 +1,27 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    
+
+    {
+      "name": "Debug STM32L452CET6 (ST-LINK via OpenOCD)",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}\\build\\Debug\\STM-2.elf",
+      "preLaunchTask": "CMake Build Debug",
+      "postStartSessionCommands": [
+        "continue"
+      ],
+      "device": "STM32L452CET6",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32l4x.cfg"
+      ],
+      "openOCDLaunchCommands": [
+        "adapter speed 100"
+      ]
+    }
+  ]
+}

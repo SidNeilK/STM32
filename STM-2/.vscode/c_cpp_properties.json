@@ -1,0 +1,29 @@
+{
+  "configurations": [
+    {
+      "name": "STM32L452 Debug",
+      "compileCommands": "${workspaceFolder}/build/Debug/compile_commands.json",
+      "compilerPath": "C:/ProgramData/chocolatey/bin/arm-none-eabi-gcc.exe",
+      "includePath": [
+        "${workspaceFolder}/Core/Inc",
+        "${workspaceFolder}/USB_DEVICE/App",
+        "${workspaceFolder}/USB_DEVICE/Target",
+        "${workspaceFolder}/Drivers/STM32L4xx_HAL_Driver/Inc",
+        "${workspaceFolder}/Drivers/STM32L4xx_HAL_Driver/Inc/Legacy",
+        "${workspaceFolder}/Drivers/CMSIS/Device/ST/STM32L4xx/Include",
+        "${workspaceFolder}/Drivers/CMSIS/Include",
+        "${workspaceFolder}/Middlewares/ST/STM32_USB_Device_Library/Core/Inc",
+        "${workspaceFolder}/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Inc",
+        "${workspaceFolder}/Middlewares/Third_Party/FreeRTOS/Source/include",
+        "${workspaceFolder}/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2",
+        "${workspaceFolder}/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F"
+      ],
+      "defines": [
+        "USE_HAL_DRIVER",
+        "STM32L452xx",
+        "DEBUG"
+      ]
+    }
+  ],
+  "version": 4
+}
